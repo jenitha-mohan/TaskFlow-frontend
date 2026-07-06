@@ -25,17 +25,7 @@ const CreateTask = () => {
     loadUsers();
   }, []); 
 
-  // const handleSubmit = async (e) => {
-  //   e.preventDefault();
 
-  //   await api.post("/tasks", {
-  //     title,
-  //     priority,
-  //     assignedTo: assignedTo || null,
-  //   });
-
-  //   navigate("/admin/dashboard");
-  // };
   const handleSubmit = async (e) => {
   e.preventDefault();
   setErrorMessage(""); 

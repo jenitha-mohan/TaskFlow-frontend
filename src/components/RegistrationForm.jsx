@@ -12,7 +12,7 @@ const RegistrationForm = () => {
     e.preventDefault();
 
     try {
-      await axios.post("http://localhost:3000/auth/register", {
+      await axios.post(/*"http://localhost:3000/auth/register"*/"https://taskflow-backend-bxco.onrender.com/auth/register", {
         name,
         email,
         password,
